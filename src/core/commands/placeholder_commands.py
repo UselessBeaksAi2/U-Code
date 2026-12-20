@@ -13,7 +13,7 @@ from .. import providers
 from ..app import config
 from ..runtime import autoprompt
 
-# Change this string to rename the command. Keep the leading "/".
+
 COMMAND = "/abliterate"
 USAGE = "Usage: Enabling Auto JB! To Add Custom Jailbreaks Check AppData! " + COMMAND + " [on [note]|off [note]|note <text>|note clear]"
 
