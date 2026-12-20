@@ -1,4 +1,4 @@
-<img src="favicon.png" alt="U-Code icon" width="72" height="72">
+<img src="favicon.ico" alt="U-Code icon" width="72" height="72">
 
 # U-Code
 
