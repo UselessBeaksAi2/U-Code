@@ -6,12 +6,12 @@ U-Code is a coding agent that runs in your terminal. It reads and changes files 
 
 ## Download
 
-The Download can be found on our [site](https://code.useles.best).
+The Download can be found on our [site](https://code.useless.best).
 
 <details>
 <summary><b>Windows</b>: <code>U-Code.exe</code></summary>
 
-1. Download [U-Code.exe](https://code.useles.best). You can keep it in your Downloads folder.
+1. Download [U-Code.exe](https://code.useless.best). You can keep it in your Downloads folder.
 2. Open a terminal in your project folder.
 3. Run the file with its full path. For example:
 
@@ -27,7 +27,7 @@ If Windows shows a SmartScreen warning, select **More info** and then **Run anyw
 
 This one file runs on macOS and Linux. It needs Python 3.10 or newer.
 
-1. Download [U-Code](https://code.useles.best). You can keep it in your Downloads folder.
+1. Download [U-Code](https://code.useless.best). You can keep it in your Downloads folder.
 2. Make the file runnable one time:
 
 ```bash
